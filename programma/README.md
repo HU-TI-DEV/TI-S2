@@ -204,8 +204,8 @@ Markeringen voor de onderwerpen:
 | --- | :--- |
 |     |  **Einde sprint 5** -- **Start sprint 6** |
 | ma  | `PRO` Project Pitch (**TM**) |
-| di  | [Data visualiseren](./lesprogramma/programma-infrastructuur-2.md) Flask en Node-RED 1/3 (**HP en GP**)  |
-| wo  | `ALG` Eigen Library en Applicatie - Korte uitleg Plan van Aanpak - Canvas (**GP**) <br> `HWI` [Servo Controller 2 - LTspice](./lesprogramma/programma-servocontroller-2.md) (**HP**) |
+| di  | Feedback op Plan van Aanpak Library (**HP en GP**)  |
+| wo  | `ALG` Werken aan eigen Library en Applicatie (**GP**) <br> `HWI` [Servo Controller 2 - LTspice](./lesprogramma/programma-servocontroller-2.md) (**HP**) |
 | do  | `HWI` [Servo Controller 3 - afronding](./lesprogramma/programma-servocontroller-3.md) (**HP**) |
 |     | **Peilmoment 3** |
 
@@ -215,7 +215,7 @@ Markeringen voor de onderwerpen:
 | --- | :--- |
 | ma  | `PRO` Teamcoaching (**TM**) |
 | di  | `PRO` Project werk & Voorbereiden lesstof van di, wo. en do. (**zelfstandig werken**) <!-- scholingsdag docenten --> |
-| wo  | [Data visualiseren](./lesprogramma/programma-infrastructuur-2.md) Flask en Node-RED 2/3 (**HP en GP**) |
+| wo  |  `ALG` Werken aan eigen library en applicatie (**HP en GP**) |
 | do  | `C++` Feedback & [SFML](./lesprogramma/programma-sfml.md) (**GP**) |
 
 
@@ -225,7 +225,7 @@ Markeringen voor de onderwerpen:
 | --- | :--- |
 |     |  **Einde sprint 6** -- **Start sprint 7** |
 | ma  | `PRO` Teamcoaching (**TM**) |
-| di  | [Data visualiseren](./lesprogramma/programma-infrastructuur-2.md) Flask en Node-RED 3/3 en presenteer je team-oplossing (**HP en GP**)|
+| di  |  `ALG` Presenteer je team-oplossing en [Data visualiseren](./lesprogramma/programma-infrastructuur-2.md) Flask en Node-RED (summary) (**HP en GP**)|
 | wo  | `ALG` Werken aan eigen library (**TM**) & **Inlevering eigen library** |
 | do  | `C++` Feedback (**GP**) & [Objecten en waarden](../software/c++/oop-concepten/objecten-en-waarden/README.md), [Units en waarden](../software/c++/oop-concepten/units-en-waarden/README.md), [Decorator](../software/c++/patronen/README.md) & [Adapter](../software/c++/patronen/adapter/README.md) patterns (**GP**) |
 
