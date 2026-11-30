@@ -84,10 +84,10 @@ Markeringen voor de onderwerpen:
 
 | Dag | Project & Kennissessie |
 | --- | :--- |
-| ma  | `PRO` [Git, je persoonlijke repo](./lesprogramma/programma-git.md) (**TM**) |
-| di  | `C++` [Loops en vector](../programma/lesprogramma/programma-cpp-loops-vector.md) (**GP**) |
-| wo  | `HWI` [Digital-I/O](./lesprogramma/programma-digital-io.md), [ADC](./lesprogramma/programma-ADC.md) en maak voor *Analoge Pin uitlezen* [een portfolio-item](./lesprogramma/programma-portfolio-item.md) (**HP**) |
-| do  | `C++` [Inlezen van gegevens: cin & getline](../programma/lesprogramma/programma-cpp-inlezen-gegevens.md) (**GP**) |
+| ma | `PRO` [Git, je persoonlijke repo](./lesprogramma/programma-git.md) (**TM**) |
+| di | `C++` [Loops en vector](../programma/lesprogramma/programma-cpp-loops-vector.md) (**GP**) |
+| wo | `HWI` [Digital-I/O](./lesprogramma/programma-digital-io.md), [ADC](./lesprogramma/programma-ADC.md) en maak voor *Analoge Pin uitlezen* [een portfolio-item](./lesprogramma/programma-portfolio-item.md) (**HP**) |
+| do | `C++` [Inlezen van gegevens: cin & getline](../programma/lesprogramma/programma-cpp-inlezen-gegevens.md) (**GP**) |
 
 ### Onderwijsweek A3 (14-09-2026)
 
@@ -103,7 +103,7 @@ Markeringen voor de onderwerpen:
 
 | Dag | Project & Kennissessie |
 | --- | :--- |
-| ma  | `PRO` [Uitleg project](./lesprogramma/programma-uitleg-project.md), [Git- werken met een team-repo](./lesprogramma/programma-git-2.md) (**HS**) <!-- TM in ontwikkelweek --> |
+| ma | `PRO` [Uitleg project](./lesprogramma/programma-uitleg-project.md), [Git- werken met een team-repo](./lesprogramma/programma-git-2.md) (**HS**) <!-- TM in ontwikkelweek --> |
 | di | `C++` [Bits en bitoperatoren](../programma/lesprogramma/programma-cpp-bits.md) (**GP**) |
 | wo | `HWI` [SPI](./lesprogramma/programma-SPI.md), [I2C - deel I (PCF8591)](./lesprogramma/programma-i2c-1.md) (**HP**) |
 | do | `ALG` **Beursbezoek** [WOTS - World Of Technology and Science](https://fhi.nl/en/wots), WOTS in Utrecht, verzamelen: 10 uur inschrijfbalie Jaarbeurs (**HS**) of 9:30 uur receptie HL15, met tram (**GP**) |
@@ -138,7 +138,6 @@ Markeringen voor de onderwerpen:
 | wo  | `HWI` [Kirchhoff, LED](./lesprogramma/programma-kirchhoff-led.md) (**HP**)  |
 | do  | LoRa. **vanaf 10.00 uur!** [Arduino IDE en de Raspberry Pi Pico W](./lesprogramma/programma-LoRaWAN.md). (**HS**) |
 
-
 ### Onderwijsweek A8 (19-10-2026)
 
 > Herfstvakantie
@@ -164,16 +163,14 @@ Markeringen voor de onderwerpen:
 |     | **Peilmoment 2** |
 |     | **Einde sprint 3** |
 
-
-
 ### Onderwijsweek B1 (09-11-2026)
 
 | Dag | Project & Kennissessie |
 | --- | :--- |
-| ma  | `ALG` Gastles door [Jeroen van Loon](https://jeroenvanloon.com/life-needs-internet-2010-2025/), samen met S4. <br> Neem een pen mee! (**Jeroen & GP**) |
-| di  | `HWI` [Oscilloscoop 1 (PicoScope)](./lesprogramma/programma-oscilloscope-1.md) (**HP**) |
-| wo  | `HWI` [Pulse Width Modulation (PWM)](../hardware-interfacing/basis-elektronica/PWM-RC-filter/practicum-PWM-RC.md) (**HP**). |
-| do  | `C++` [Compositie en UML](../software/c++/oop-concepten/klassen/compositie.md), [Associatie](../software/c++/oop-concepten/klassen/associatie.md) (**GP**) |
+| ma | `ALG` Gastles door [Jeroen van Loon](https://jeroenvanloon.com/life-needs-internet-2010-2025/), samen met S4. <br> Neem een pen mee! (**Jeroen & GP**) |
+| di | `HWI` [Oscilloscoop 1 (PicoScope)](./lesprogramma/programma-oscilloscope-1.md) (**HP**) |
+| wo | `HWI` [Pulse Width Modulation (PWM)](../hardware-interfacing/basis-elektronica/PWM-RC-filter/practicum-PWM-RC.md) (**HP**). |
+| do | `C++` [Compositie en UML](../software/c++/oop-concepten/klassen/compositie.md), [Associatie](../software/c++/oop-concepten/klassen/associatie.md) (**GP**) |
 
 ### Onderwijsweek B2 (16-11-2026)
 
@@ -193,10 +190,10 @@ Markeringen voor de onderwerpen:
 
 | Dag | Project & Kennissessie |
 | --- | :--- |
-| ma  | `PRO` [Finite state machine](./lesprogramma/programma-fsm.md) (**TM**) |
-| di  | `C++` [Catch2](../software/c++/oop-concepten/unit-tests/README.md#catch2) en [Doxygen](../software/c++/oop-concepten/doxygen/README.md), [Library testen en documenteren](../programma/lesprogramma/programma-cpp-doxygen-unittesting.md) (**GP**) |
-| wo  | `HWI` [Transistor en Condensator](./lesprogramma/programma-transistor-condensator.md), Darlington, ULN2003 (**HP**) <br> [Oscilloscoop 2 (meten aan hardware)](./lesprogramma/programma-oscilloscope-2.md) (**HP**) |
-| do  | `HWI` Workshop Datasheet lezen, [Servo Controller 1 - NE555](./lesprogramma/programma-servocontroller-1.md) (**HP**) |
+| ma | `PRO` [Finite state machine](./lesprogramma/programma-fsm.md) (**TM**) |
+| di | `C++` [Catch2](../software/c++/oop-concepten/unit-tests/README.md#catch2) en [Doxygen](../software/c++/oop-concepten/doxygen/README.md), [Library testen en documenteren](../programma/lesprogramma/programma-cpp-doxygen-unittesting.md) (**GP**) |
+| wo | `HWI` [Transistor en Condensator](./lesprogramma/programma-transistor-condensator.md), Darlington, ULN2003 (**HP**) <br> [Oscilloscoop 2 (meten aan hardware)](./lesprogramma/programma-oscilloscope-2.md) (**HP**) |
+| do | `HWI` Workshop Datasheet lezen, [Servo Controller 1 - NE555](./lesprogramma/programma-servocontroller-1.md) (**HP**) |
 
 ### Onderwijsweek B4 (30-11-2026)
 
@@ -204,8 +201,8 @@ Markeringen voor de onderwerpen:
 | --- | :--- |
 |     |  **Einde sprint 5** -- **Start sprint 6** |
 | ma  | `PRO` Project Pitch (**TM**) |
-| di  | Feedback op Plan van Aanpak Library (**HP en GP**)  |
-| wo  | `ALG` Werken aan eigen Library en Applicatie (**GP**) <br> `HWI` [Servo Controller 2 - LTspice](./lesprogramma/programma-servocontroller-2.md) (**HP**) |
+| di  | `ALG` Feedback op Plan van Aanpak Library (**HP en GP**)  |
+| wo  | `ALG` Werken aan eigen Library en Applicatie (**GP**) <br> `HWI` [Servo Controller 2 - LTspice](./lesprogramma/programma-servocontroller-2.md) (**HP**) **vanaf 10:00** |
 | do  | `HWI` [Servo Controller 3 - afronding](./lesprogramma/programma-servocontroller-3.md) (**HP**) |
 |     | **Peilmoment 3** |
 
@@ -213,11 +210,10 @@ Markeringen voor de onderwerpen:
 
 | Dag | Project & Kennissessie |
 | --- | :--- |
-| ma  | `PRO` Teamcoaching (**TM**) |
-| di  | `PRO` Project werk & Voorbereiden lesstof van di, wo. en do. (**zelfstandig werken**) <!-- scholingsdag docenten --> |
-| wo  |  `ALG` Werken aan eigen library en applicatie (**HP en GP**) |
-| do  | `C++` Feedback & [SFML](./lesprogramma/programma-sfml.md) (**GP**) |
-
+| ma | `PRO` Teamcoaching (**TM**) |
+| di | `PRO` Project werk & Voorbereiden lesstof van di, wo. en do. (**zelfstandig werken**) <!-- scholingsdag docenten --> |
+| wo | `ALG` Werken aan eigen library en applicatie (**HP en GP**) |
+| do | `C++` Feedback & [SFML](./lesprogramma/programma-sfml.md) (**GP**) |
 
 ### Onderwijsweek B6 (14-12-2026)
 
@@ -225,7 +221,7 @@ Markeringen voor de onderwerpen:
 | --- | :--- |
 |     |  **Einde sprint 6** -- **Start sprint 7** |
 | ma  | `PRO` Teamcoaching (**TM**) |
-| di  |  `ALG` Presenteer je team-oplossing en [Data visualiseren](./lesprogramma/programma-infrastructuur-2.md) Flask en Node-RED (summary) (**HP en GP**)|
+| di  | `PRO` Presenteer je team-oplossing <br> `HWI` [Data visualiseren](./lesprogramma/programma-infrastructuur-2.md) Flask en Node-RED (summary) (**HP en GP**)|
 | wo  | `ALG` Werken aan eigen library (**TM**) & **Inlevering eigen library** |
 | do  | `C++` Feedback (**GP**) & [Objecten en waarden](../software/c++/oop-concepten/objecten-en-waarden/README.md), [Units en waarden](../software/c++/oop-concepten/units-en-waarden/README.md), [Decorator](../software/c++/patronen/README.md) & [Adapter](../software/c++/patronen/adapter/README.md) patterns (**GP**) |
 
@@ -242,11 +238,10 @@ Markeringen voor de onderwerpen:
 | Dag | Project & Kennissessie |
 | --- | :--- |
 | ma  | `PRO` [Toelichting eindpresentatie en het maken van een poster](./lesprogramma/programma-eindpresentatie.md) (**TM**) <br> `ALG` Library assessments (**TM & HP**) |
-| di  | `ALG` Werken aan project (**HS & TM**) <br> `ALG` Library assessments (**GP & HP**) |
+| di  | `PRO` Werken aan project (**HS & TM**) <br> `ALG` Library assessments (**GP & HP**) |
 | wo  | [RFID](./lesprogramma/programma-rfid.md) Lezen en schrijven van data met RFID (**HS**) |
 | do  | `PRO` [Eindpresentatie](./lesprogramma/programma-eindpresentatie.md) (**TM**) |
 |     | **Eindbeslissing** |
-
 
 ### Afrondingsweek B10 (11-01-2027)
 
