@@ -23,10 +23,10 @@
 
 - Je mag ervan uitgaan dat een LED goed zichtbaar brandt als er 1mA of meer doorheen gaat.
 
-- Een potentiometer (potmeter) kun je in LTspice modelleren met twee serieweerstanden.
+- Een potentiometer (potmeter) kun je in LTspice modelleren met twee serieweerstanden.\
   Je kunt de waarden van die twee serieweerstanden aanpassen, maar moet er dan wel
   voor zorgen dat de som van die weerstanden gelijk blijft
-  (dus bijvoorbeeld 10kOhm bij een 10kOhm potentiometer).
+  (dus bijvoorbeeld 500kOhm bij een 500kOhm potentiometer).
 
   Alternatief kun je er een (custom-) model voor gebruiken of maken, waarbij de stand met een parameter in te stellen is. (Dat zou je dan even met hulp van het Internet kunnen uitvogelen.)
 
@@ -48,19 +48,17 @@ Bouw in LTspice als volgt dat model uit de datasheet van de `NE555` na:
 
 Gebruik daarbij:
 
-- het model `UniversalOpamp2` (zie tips) voor de comparators.
-- een N-MOSFET met geschikte $V_{gsth}$ voor T1 is de `AO6408` (alfa-oscar-six-four-zero-eight))
-- de standaard Set-Reset-FlipFlop `SRFLOP`
-  - NB: deze standaard (te eenvoudige) flipflop heeft altijd uitgangsspanningsniveaus tussen de 0 en 1V
-  - dat is niet realistisch. normaalgesproken hoort het tussen 0V en de voedingsspanning, in dit geval 5V, te zijn
-  - om dat te repareren voegen we een spanningsversterker toe\
-    (zoek op symbool `E` in de componenten lijst, pas aan met versterkingsfactor 5).
-- een testspanningsbron met `PWL` (PieceWiseLinear) testsignaal dat
+- `UniversalOpamp2` voor de comparators (zie tips).
+- `AO6408` (alfa-oscar-six-four-zero-eight)), een N-MOSFET met geschikte $V_{gsth}$ voor M1\
+  (begin met de generieke 'NMOS' component en kies de AO6408 met 'Pick new MOSFET').
+- `SRFLOP`, het standaard Set-Reset-FlipFlop\
+  (zet de uitgangsspanning op 5V met `Vhigh=5` in het veld "Value" van de eigenschappen).
+- `PWL` (PieceWiseLinear) als testspanningsbron om een testsignaal te maken dat
   binnen 1 seconde van 0 Volt tot 5 Volt gaat en binnen de seconde erna weer terug naar 0 Volt.
-- voor de knooppuntsspanningen `Net Name` om te veel spaghetti van draden te voorkomen en
+- `Net Name` voor de knooppuntsspanningen om te veel spaghetti van draden te voorkomen en
    de knooppuntsspanningen makkelijker te kunnen inspecteren.
 
-Controleer voor je verder gaat of na het bouwen de Transient simulatie van de spanning VTest en de drainstroom Id van Mosfet M1 er als volgt uitzien:
+Controleer voor je verder gaat of na het bouwen de 'Transient' simulatie van de spanning `VTest` en de drainstroom `Id` van Mosfet M1 er als volgt uitzien:
 
 <img src="./media/media/zelfgemaakte_ne555_simulatie.png" width="700px"/>
 
