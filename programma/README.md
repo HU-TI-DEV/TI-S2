@@ -221,9 +221,9 @@ Markeringen voor de onderwerpen:
 | --- | :--- |
 |     |  **Einde sprint 6** -- **Start sprint 7** |
 | ma  | `PRO` Teamcoaching (**TM**) |
-| di  | `PRO` Presenteer je team-oplossing <br> `HWI` [Data visualiseren](./lesprogramma/programma-infrastructuur-2.md) Flask en Node-RED (summary) (**HP en GP**)|
+| di  | `PRO` Presenteer je team-oplossing (**HP en GP**) <br> `HWI` Hardware Interfacing feedback (**HP**)|
 | wo  | `ALG` Werken aan eigen library (**TM**) & **Inlevering eigen library** |
-| do  | `C++` Feedback (**GP**) & [Objecten en waarden](../software/c++/oop-concepten/objecten-en-waarden/README.md), [Units en waarden](../software/c++/oop-concepten/units-en-waarden/README.md), [Decorator](../software/c++/patronen/README.md) & [Adapter](../software/c++/patronen/adapter/README.md) patterns (**GP**) |
+| do  | `HWI` [Data visualiseren](./lesprogramma/programma-infrastructuur-2.md) Flask en Node-RED (summary) (**HS**) <br> `C++` Feedback (**GP**) & [Objecten en waarden](../software/c++/oop-concepten/objecten-en-waarden/README.md), [Units en waarden](../software/c++/oop-concepten/units-en-waarden/README.md), [Decorator](../software/c++/patronen/README.md) & [Adapter](../software/c++/patronen/adapter/README.md) patterns (**GP**) |
 
 ### Onderwijsweek B7 (21-12-2026)
 
@@ -237,9 +237,9 @@ Markeringen voor de onderwerpen:
 
 | Dag | Project & Kennissessie |
 | --- | :--- |
-| ma  | `PRO` [Toelichting eindpresentatie en het maken van een poster](./lesprogramma/programma-eindpresentatie.md) (**TM**) <br> `ALG` Library assessments (**TM & HP**) |
+| ma  | `PRO` [Toelichting eindpresentatie en het maken van een poster](./lesprogramma/programma-eindpresentatie.md) (**TM**) |
 | di  | `PRO` Werken aan project (**HS & TM**) <br> `ALG` Library assessments (**GP & HP**) |
-| wo  | [RFID](./lesprogramma/programma-rfid.md) Lezen en schrijven van data met RFID (**HS**) |
+| wo  | `ALG` Library assessments (**GP & HP**) |
 | do  | `PRO` [Eindpresentatie](./lesprogramma/programma-eindpresentatie.md) (**TM**) |
 |     | **Eindbeslissing** |
 
